@@ -1,0 +1,6 @@
+dist/
+upstream/
+*.zip
+*.tar
+__pycache__/
+.DS_Store
